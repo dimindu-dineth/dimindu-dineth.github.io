@@ -1,367 +1,367 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dineth Dilshan | Technical Support, Excel &amp; Operations</title>
-  <style>
-    :root {
-      --bg: #0b1120;
-      --card: #111827;
-      --border: #1f2937;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #10b981;
-      --accent-hover: #059669;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dineth Dilshan | Technical Support, Excel &amp; Operations</title>
+<style>
+:root {
+--bg: #0b1120;
+--card: #111827;
+--border: #1f2937;
+--text: #f3f4f6;
+--muted: #9ca3af;
+--accent: #10b981;
+--accent-hover: #059669;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+background: var(--bg);
+color: var(--text);
+line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
 
-    /* Header */
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(11, 17, 32, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-wrap {
-      max-width: 1100px; margin: 0 auto; padding: 0 20px; height: 64px;
-      display: flex; align-items: center; justify-content: space-between;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; }
-    .brand-badge {
-      width: 34px; height: 34px; border-radius: 9px;
-      background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.35);
-      color: #34d399; display: grid; place-items: center; font-weight: 800;
-    }
-    .nav-links { display: flex; gap: 22px; font-size: 0.92rem; color: #cbd5e1; }
-    .nav-links a:hover { color: #34d399; }
+/* Header */
+header {
+position: sticky; top: 0; z-index: 40;
+background: rgba(11, 17, 32, 0.92);
+backdrop-filter: blur(10px);
+border-bottom: 1px solid var(--border);
+}
+.nav-wrap {
+max-width: 1100px; margin: 0 auto; padding: 0 20px; height: 64px;
+display: flex; align-items: center; justify-content: space-between;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; }
+.brand-badge {
+width: 34px; height: 34px; border-radius: 9px;
+background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.35);
+color: #34d399; display: grid; place-items: center; font-weight: 800;
+}
+.nav-links { display: flex; gap: 22px; font-size: 0.92rem; color: #cbd5e1; }
+.nav-links a:hover { color: #34d399; }
 
-    /* Buttons */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 10px 20px; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
-      border: 1px solid transparent; cursor: pointer; transition: 0.18s ease;
-    }
-    .btn-primary { background: var(--accent); color: #052e16; }
-    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
-    .btn-ghost { background: var(--card); border-color: var(--border); color: var(--text); }
-    .btn-ghost:hover { border-color: var(--accent); color: #34d399; }
+/* Buttons */
+.btn {
+display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+padding: 10px 20px; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
+border: 1px solid transparent; cursor: pointer; transition: 0.18s ease;
+}
+.btn-primary { background: var(--accent); color: #052e16; }
+.btn-primary:hover { background: var(--accent-hover); color: #fff; }
+.btn-ghost { background: var(--card); border-color: var(--border); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: #34d399; }
 
-    /* Layout */
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-    section { padding: 68px 0; border-bottom: 1px solid rgba(31, 41, 55, 0.65); }
-    .kicker { color: #34d399; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
-    h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; color: #fff; }
-    .sub { color: var(--muted); margin-top: 8px; max-width: 650px; }
+/* Layout */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+section { padding: 68px 0; border-bottom: 1px solid rgba(31, 41, 55, 0.65); }
+.kicker { color: #34d399; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; color: #fff; }
+.sub { color: var(--muted); margin-top: 8px; max-width: 650px; }
 
-    /* Hero */
-    .hero {
-      padding: 80px 0 60px; text-align: center;
-      background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.18), transparent 60%);
-    }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.28);
-      color: #6ee7b7; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
-    }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; }
-    h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); font-weight: 800; line-height: 1.15; color: #fff; }
-    h1 span { color: #34d399; }
-    .hero p { max-width: 700px; margin: 16px auto 0; color: #cbd5e1; font-size: 1.05rem; }
+/* Hero */
+.hero {
+padding: 80px 0 60px; text-align: center;
+background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.18), transparent 60%);
+}
+.pill {
+display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.28);
+color: #6ee7b7; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); font-weight: 800; line-height: 1.15; color: #fff; }
+h1 span { color: #34d399; }
+.hero p { max-width: 700px; margin: 16px auto 0; color: #cbd5e1; font-size: 1.05rem; }
 
-    .stats {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px;
-      max-width: 760px; margin: 36px auto 0;
-    }
-    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
-    .stat strong { display: block; font-size: 1.6rem; color: #fff; }
-    .stat span { color: var(--muted); font-size: 0.85rem; }
+.stats {
+display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px;
+max-width: 760px; margin: 36px auto 0;
+}
+.stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+.stat strong { display: block; font-size: 1.6rem; color: #fff; }
+.stat span { color: var(--muted); font-size: 0.85rem; }
 
-    /* Grids & Cards */
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 26px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; margin-top: 26px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 26px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
-    }
-    .card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 6px; }
-    .card p, .card li { color: var(--muted); font-size: 0.93rem; }
-    .card ul { padding-left: 18px; margin-top: 8px; }
-    .meta { color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
+/* Grids & Cards */
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 26px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; margin-top: 26px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 26px; }
+.card {
+background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+}
+.card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 6px; }
+.card p, .card li { color: var(--muted); font-size: 0.93rem; }
+.card ul { padding-left: 18px; margin-top: 8px; }
+.meta { color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
 
-    /* Timeline */
-    .timeline { margin-top: 26px; border-left: 2px solid var(--border); padding-left: 24px; display: grid; gap: 18px; }
-    .t-item { position: relative; }
-    .t-item::before {
-      content: ""; position: absolute; left: -31px; top: 24px; width: 12px; height: 12px;
-      border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--bg);
-    }
+/* Timeline */
+.timeline { margin-top: 26px; border-left: 2px solid var(--border); padding-left: 24px; display: grid; gap: 18px; }
+.t-item { position: relative; }
+.t-item::before {
+content: ""; position: absolute; left: -31px; top: 24px; width: 12px; height: 12px;
+border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--bg);
+}
 
-    /* Contact Button List with Logos */
-    .contact-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 24px; }
-    .contact-item {
-      display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px;
-      background: var(--card); border: 1px solid var(--border); font-weight: 600; font-size: 0.94rem;
-      transition: 0.18s ease;
-    }
-    .contact-item:hover { border-color: var(--accent); transform: translateY(-2px); color: #6ee7b7; }
-    .contact-sub { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 400; }
-    .icon-box {
-      width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
-      display: grid; place-items: center; background: rgba(16, 185, 129, 0.12); color: #34d399;
-    }
-    .icon-box svg { width: 19px; height: 19px; fill: currentColor; }
+/* Contact Button List with Logos */
+.contact-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 24px; }
+.contact-item {
+display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px;
+background: var(--card); border: 1px solid var(--border); font-weight: 600; font-size: 0.94rem;
+transition: 0.18s ease;
+}
+.contact-item:hover { border-color: var(--accent); transform: translateY(-2px); color: #6ee7b7; }
+.contact-sub { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 400; }
+.icon-box {
+width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
+display: grid; place-items: center; background: rgba(16, 185, 129, 0.12); color: #34d399;
+}
+.icon-box svg { width: 19px; height: 19px; fill: currentColor; }
 
-    /* Hire Modal */
-    .modal-bg {
-      position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center;
-      background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(5px); padding: 18px;
-    }
-    .modal-bg.open { display: flex; }
-    .modal {
-      width: 100%; max-width: 420px; background: var(--card); border: 1px solid var(--border);
-      border-radius: 18px; padding: 24px; display: grid; gap: 14px;
-    }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; }
-    .modal textarea {
-      width: 100%; min-height: 90px; padding: 11px; border-radius: 10px;
-      background: var(--bg); border: 1px solid var(--border); color: #fff; font-family: inherit;
-    }
-    .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+/* Hire Modal */
+.modal-bg {
+position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center;
+background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(5px); padding: 18px;
+}
+.modal-bg.open { display: flex; }
+.modal {
+width: 100%; max-width: 420px; background: var(--card); border: 1px solid var(--border);
+border-radius: 18px; padding: 24px; display: grid; gap: 14px;
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; }
+.modal textarea {
+width: 100%; min-height: 90px; padding: 11px; border-radius: 10px;
+background: var(--bg); border: 1px solid var(--border); color: #fff; font-family: inherit;
+}
+.modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
-    footer { padding: 28px 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+footer { padding: 28px 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
 
-    @media (max-width: 780px) {
-      .nav-links { display: none; }
-      .modal-actions { grid-template-columns: 1fr; }
-    }
-  </style>
+@media (max-width: 780px) {
+.nav-links { display: none; }
+.modal-actions { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body>
 
-  <!-- Header (Hire Me ONLY in right corner) -->
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#home">
-        <span class="brand-badge">D</span>
-        <span>Dineth<span style="color:#34d399">.</span></span>
-      </a>
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button id="hire-me-btn" type="button" class="btn btn-primary">Hire Me</button>
-    </div>
-  </header>
+<!-- Header (Hire Me ONLY in right corner) -->
+<header>
+<div class="nav-wrap">
+<a class="brand" href="#home">
+<span class="brand-badge">D</span>
+<span>Dineth<span style="color:#34d399">.</span></span>
+</a>
+<nav class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+<button id="hire-me-btn" type="button" class="btn btn-primary">Hire Me</button>
+</div>
+</header>
 
-  <!-- Hero -->
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="pill"><span class="dot"></span>Available for Full-Time / Part-Time Remote Roles • Galle, Sri Lanka</div>
-      <h1>Hi, I'm <span>Dineth Dilshan</span></h1>
-      <p>
-        Technical Support &amp; Operations Specialist helping businesses streamline workflows with Excel Data Cleaning, Microsoft 365 &amp; IT Support, Canva Design, and Hospitality Virtual Assistance.
-      </p>
-      <div class="stats">
-        <div class="stat"><strong>3+</strong><span>Years Experience</span></div>
-        <div class="stat"><strong>95%+</strong><span>Client Satisfaction</span></div>
-        <div class="stat"><strong>4</strong><span>Core Specialties</span></div>
-        <div class="stat"><strong>24/7</strong><span>Flexible Time Zones</span></div>
-      </div>
-    </div>
-  </section>
+<!-- Hero -->
+<section id="home" class="hero">
+<div class="container">
+<div class="pill"><span class="dot"></span>Available for Full-Time / Part-Time Remote Roles • Galle, Sri Lanka</div>
+<h1>Hi, I'm <span>Dineth Dilshan</span></h1>
+<p>
+Technical Support &amp; Operations Specialist helping businesses streamline workflows with Excel Data Cleaning, Microsoft 365 &amp; IT Support, Canva Design, and Hospitality Virtual Assistance.
+</p>
+<div class="stats">
+<div class="stat"><strong>3+</strong><span>Years Experience</span></div>
+<div class="stat"><strong>95%+</strong><span>Client Satisfaction</span></div>
+<div class="stat"><strong>4</strong><span>Core Specialties</span></div>
+<div class="stat"><strong>24/7</strong><span>Flexible Time Zones</span></div>
+</div>
+</div>
+</section>
 
-  <!-- About -->
-  <section id="about">
-    <div class="container">
-      <div class="kicker">About Me</div>
-      <h2>Reliable Operations &amp; Technical Support</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="meta">Galle, Sri Lanka</div>
-          <h3>Dineth Dilshan</h3>
-          <p>Experienced in remote operations, client support, Windows 10/11 troubleshooting, Microsoft 365, SharePoint, Teams, Excel billing/inventory logs, and Canva promotional design.</p>
-        </div>
-        <div class="card">
-          <div class="meta">Certifications &amp; Languages</div>
-          <h3>Credentials &amp; Communication</h3>
-          <ul>
-            <li>Digital Marketing Fundamentals – Alison (2026)</li>
-            <li>Solar System &amp; OBM Technician – VTA</li>
-            <li>Languages: Sinhala (Native), English, Tamil</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- About -->
+<section id="about">
+<div class="container">
+<div class="kicker">About Me</div>
+<h2>Reliable Operations &amp; Technical Support</h2>
+<div class="grid-2">
+<div class="card">
+<div class="meta">Galle, Sri Lanka</div>
+<h3>Dineth Dilshan</h3>
+<p>Experienced in remote operations, client support, Windows 10/11 troubleshooting, Microsoft 365, SharePoint, Teams, Excel billing/inventory logs, and Canva promotional design.</p>
+</div>
+<div class="card">
+<div class="meta">Certifications &amp; Languages</div>
+<h3>Credentials &amp; Communication</h3>
+<ul>
+<li>Digital Marketing Fundamentals – Alison (2026)</li>
+<li>Solar System &amp; OBM Technician – VTA</li>
+<li>Languages: Sinhala (Native), English (Intermediate), Tamil (Basic)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- Services -->
-  <section id="services">
-    <div class="container">
-      <div class="kicker">Services</div>
-      <h2>How I Can Help Your Business</h2>
-      <div class="grid-4">
-        <div class="card">
-          <h3>Excel Data &amp; Spreadsheets</h3>
-          <p>Data cleaning, Pivot Tables, VLOOKUP formulas, and structured billing/inventory trackers.</p>
-        </div>
-        <div class="card">
-          <h3>M365 &amp; IT Troubleshooting</h3>
-          <p>Microsoft 365, Windows 10/11 diagnostics, printer/network fixes &amp; remote support.</p>
-        </div>
-        <div class="card">
-          <h3>Canva Promotional Design</h3>
-          <p>Social media graphics, flyers, service packages, and editable Canva templates.</p>
-        </div>
-        <div class="card">
-          <h3>Hospitality &amp; Ops VA</h3>
-          <p>Airbnb &amp; booking management, guest messaging, supplier coordination &amp; daily logs.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- Services -->
+<section id="services">
+<div class="container">
+<div class="kicker">Services</div>
+<h2>How I Can Help Your Business</h2>
+<div class="grid-4">
+<div class="card">
+<h3>Excel Data &amp; Spreadsheets</h3>
+<p>Data cleaning, Pivot Tables, VLOOKUP formulas, and structured billing/inventory trackers.</p>
+</div>
+<div class="card">
+<h3>M365 &amp; IT Troubleshooting</h3>
+<p>Microsoft 365, Windows 10/11 diagnostics, printer/network fixes &amp; remote support.</p>
+</div>
+<div class="card">
+<h3>Canva Promotional Design</h3>
+<p>Social media graphics, flyers, service packages, and editable Canva templates.</p>
+</div>
+<div class="card">
+<h3>Hospitality &amp; Ops VA</h3>
+<p>Airbnb &amp; booking management, guest messaging, supplier coordination &amp; daily logs.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- Experience -->
-  <section id="experience">
-    <div class="container">
-      <div class="kicker">Career Journey</div>
-      <h2>Work Experience</h2>
-      <div class="timeline">
-        <div class="t-item card">
-          <div class="meta">Apr 2026 – Present</div>
-          <h3>Manager (Operations &amp; Guest Relations)</h3>
-          <p><strong style="color:#e5e7eb;">Asian Villa • Galle, Sri Lanka</strong></p>
-          <ul>
-            <li>Managed daily operations, guest bookings, reservation confirmations, and guest relations.</li>
-            <li>Handled vendor coordination, follow-ups, billing records, and social media promotion.</li>
-          </ul>
-        </div>
-        <div class="t-item card">
-          <div class="meta">Sep 2025 – Mar 2026</div>
-          <h3>Technical Support &amp; Customer Specialist</h3>
-          <p><strong style="color:#e5e7eb;">Keenfor Pvt Ltd</strong></p>
-          <ul>
-            <li>Delivered step-by-step technical solutions and client support across Windows and M365.</li>
-            <li>Documented recurring issues and managed timely follow-ups.</li>
-          </ul>
-        </div>
-        <div class="t-item card">
-          <div class="meta">Sep 2024 – Aug 2025</div>
-          <h3>Front Desk &amp; Guest Services Associate</h3>
-          <p><strong style="color:#e5e7eb;">Sea Green Hotel &amp; Restaurant</strong></p>
-          <ul>
-            <li>Coordinated check-ins, reservations, and accurate daily records.</li>
-            <li>Resolved guest inquiries smoothly across service teams.</li>
-          </ul>
-        </div>
-        <div class="t-item card">
-          <div class="meta">2023 – 2025</div>
-          <h3>Technical Operations &amp; Mill Operator</h3>
-          <p><strong style="color:#e5e7eb;">Lanka Mineral Sands Limited</strong></p>
-          <ul>
-            <li>Operated plant panel boards and monitored automated systems with operational logs.</li>
-            <li>Performed structured diagnostics and preventive maintenance.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- Experience -->
+<section id="experience">
+<div class="container">
+<div class="kicker">Career Journey</div>
+<h2>Work Experience</h2>
+<div class="timeline">
+<div class="t-item card">
+<div class="meta">Apr 2026 – Dec 2026</div>
+<h3>Manager (Operations &amp; Guest Relations)</h3>
+<p><strong style="color:#e5e7eb;">Asian Villa • Galle, Sri Lanka</strong></p>
+<ul>
+<li>Managed daily operations, guest bookings, reservation confirmations, and guest relations.</li>
+<li>Handled vendor coordination, follow-ups, billing records, and social media promotion.</li>
+</ul>
+</div>
+<div class="t-item card">
+<div class="meta">Sep 2025 – Mar 2026</div>
+<h3>Technical Support &amp; Customer Specialist</h3>
+<p><strong style="color:#e5e7eb;">Keenfor Pvt Ltd</strong></p>
+<ul>
+<li>Delivered step-by-step technical solutions and client support across Windows and M365.</li>
+<li>Documented recurring issues and managed timely follow-ups.</li>
+</ul>
+</div>
+<div class="t-item card">
+<div class="meta">Sep 2024 – Aug 2025</div>
+<h3>Front Desk &amp; Guest Services Associate</h3>
+<p><strong style="color:#e5e7eb;">Sea Green Hotel &amp; Restaurant</strong></p>
+<ul>
+<li>Coordinated check-ins, reservations, and accurate daily records.</li>
+<li>Resolved guest inquiries smoothly across service teams.</li>
+</ul>
+</div>
+<div class="t-item card">
+<div class="meta">Oct 2023 – Aug 2024</div>
+<h3>Technical Operations &amp; Systems Technician</h3>
+<p><strong style="color:#e5e7eb;">Lanka Mineral Sands Limited</strong></p>
+<ul>
+<li>Operated plant panel boards and monitored automated systems with operational logs.</li>
+<li>Performed structured diagnostics and preventive maintenance.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- Contact Button List at Bottom with Logos -->
-  <section id="contact">
-    <div class="container">
-      <div class="kicker">Contact &amp; Socials</div>
-      <h2>Connect With Me</h2>
-      <p class="sub">Click any channel below to message me directly or open my profiles.</p>
+<!-- Contact Button List at Bottom with Logos -->
+<section id="contact">
+<div class="container">
+<div class="kicker">Contact &amp; Socials</div>
+<h2>Connect With Me</h2>
+<p class="sub">Click any channel below to message me directly or open my profiles.</p>
 
-      <div class="contact-list">
-        <a class="contact-item" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Kgdddilshan@gmail.com&amp;su=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>
-          <span>Gmail<span class="contact-sub">Kgdddilshan@gmail.com</span></span>
-        </a>
-        <a class="contact-item" href="https://wa.me/94758247613?text=Hi%20Dineth%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.05L2 22l5.1-1.52A9.93 9.93 0 1 0 12.04 2Zm5.75 14.1c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.5.22.57.34.07.12.07.7-.17 1.38Z"/></svg></span>
-          <span>WhatsApp<span class="contact-sub">+94 75 824 7613</span></span>
-        </a>
-        <a class="contact-item" href="https://www.linkedin.com/in/dineth-dilshan-8b09a3305?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg></span>
-          <span>LinkedIn<span class="contact-sub">dineth-dilshan-8b09a3305</span></span>
-        </a>
-        <a class="contact-item" href="https://www.facebook.com/share/1EhjuSUnBN/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg></span>
-          <span>Facebook<span class="contact-sub">Profile Link</span></span>
-        </a>
-        <a class="contact-item" href="https://www.instagram.com/dineth_dimindu?knvt=a3ljYXY0amNjamQ0&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg></span>
-          <span>Instagram<span class="contact-sub">@dineth_dimindu</span></span>
-        </a>
-        <a class="contact-item" href="https://www.threads.com/@dineth_dimindu?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.762 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.027c-.845 0-1.762.26-2.338.765l-1.29-1.564c.93-.814 2.226-1.244 3.65-1.244h.045c1.612.01 2.912.567 3.76 1.61.69.847 1.11 2.025 1.246 3.505.515.242.987.533 1.41.874 1.132.912 1.85 2.13 2.075 3.524.303 1.869-.202 4.38-2.06 6.205C17.87 23.22 15.56 23.98 12.186 24Zm.208-10.312c-1.884 0-3.133.768-3.192 1.958-.055 1.123.982 1.976 2.418 1.902 1.077-.058 1.922-.47 2.51-1.224.388-.497.66-1.182.815-2.045a11.98 11.98 0 0 0-2.551-.595Z"/></svg></span>
-          <span>Threads<span class="contact-sub">@dineth_dimindu</span></span>
-        </a>
-        <a class="contact-item" href="https://x.com/dinethdils0222?s=11" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
-          <span>X<span class="contact-sub">@dinethdils0222</span></span>
-        </a>
-        <a class="contact-item" href="https://www.tiktok.com/@d.i.m.i.n.d.u?_r=1&amp;_t=ZS-9CMkK9g6VTq" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></span>
-          <span>TikTok<span class="contact-sub">@d.i.m.i.n.d.u</span></span>
-        </a>
-        <a class="contact-item" href="https://github.com/dimindu-dineth" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg></span>
-          <span>GitHub<span class="contact-sub">dimindu-dineth</span></span>
-        </a>
-        <a class="contact-item" href="https://www.fiverr.com/users/dimindu_dineth/portfolio" target="_blank" rel="noopener noreferrer">
-          <span class="icon-box"><svg viewBox="0 0 24 24"><path d="M20.5 18.5h-2.2V10h-2.6v8.5h-2.2V10h-2.1v8.5H9.2V10H7.5v8.5H5.3V8.2h2.2V6.7c0-2.4 1.5-4.2 4.3-4.2 1.1 0 2 .2 2.7.5l-.6 1.9c-.5-.2-1.1-.4-1.8-.4-1.5 0-2.3.8-2.3 2.2v1.4h10.7v10.3Z"/></svg></span>
-          <span>Fiverr<span class="contact-sub">@dimindu_dineth</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
+<div class="contact-list">
+<a class="contact-item" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Kgdddilshan@gmail.com&amp;su=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>
+<span>Gmail<span class="contact-sub">Kgdddilshan@gmail.com</span></span>
+</a>
+<a class="contact-item" href="https://wa.me/94758247613?text=Hi%20Dineth%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.05L2 22l5.1-1.52A9.93 9.93 0 1 0 12.04 2Zm5.75 14.1c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.5.22.57.34.07.12.07.7-.17 1.38Z"/></svg></span>
+<span>WhatsApp<span class="contact-sub">+94 75 824 7613</span></span>
+</a>
+<a class="contact-item" href="https://www.linkedin.com/in/dineth-dilshan-8b09a3305?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg></span>
+<span>LinkedIn<span class="contact-sub">dineth-dilshan-8b09a3305</span></span>
+</a>
+<a class="contact-item" href="https://www.facebook.com/share/1EhjuSUnBN/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg></span>
+<span>Facebook<span class="contact-sub">Profile Link</span></span>
+</a>
+<a class="contact-item" href="https://www.instagram.com/dineth_dimindu?knvt=a3ljYXY0amNjamQ0&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg></span>
+<span>Instagram<span class="contact-sub">@dineth_dimindu</span></span>
+</a>
+<a class="contact-item" href="https://www.threads.com/@dineth_dimindu?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.762 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.027c-.845 0-1.762.26-2.338.765l-1.29-1.564c.93-.814 2.226-1.244 3.65-1.244h.045c1.612.01 2.912.567 3.76 1.61.69.847 1.11 2.025 1.246 3.505.515.242.987.533 1.41.874 1.132.912 1.85 2.13 2.075 3.524.303 1.869-.202 4.38-2.06 6.205C17.87 23.22 15.56 23.98 12.186 24Zm.208-10.312c-1.884 0-3.133.768-3.192 1.958-.055 1.123.982 1.976 2.418 1.902 1.077-.058 1.922-.47 2.51-1.224.388-.497.66-1.182.815-2.045a11.98 11.98 0 0 0-2.551-.595Z"/></svg></span>
+<span>Threads<span class="contact-sub">@dineth_dimindu</span></span>
+</a>
+<a class="contact-item" href="https://x.com/dinethdils0222?s=11" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+<span>X<span class="contact-sub">@dinethdils0222</span></span>
+</a>
+<a class="contact-item" href="https://www.tiktok.com/@d.i.m.i.n.d.u?_r=1&amp;_t=ZS-9CMkK9g6VTq" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></span>
+<span>TikTok<span class="contact-sub">@d.i.m.i.n.d.u</span></span>
+</a>
+<a class="contact-item" href="https://github.com/dimindu-dineth" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg></span>
+<span>GitHub<span class="contact-sub">dimindu-dineth</span></span>
+</a>
+<a class="contact-item" href="https://www.fiverr.com/users/dimindu_dineth/portfolio" target="_blank" rel="noopener noreferrer">
+<span class="icon-box"><svg viewBox="0 0 24 24"><path d="M20.5 18.5h-2.2V10h-2.6v8.5h-2.2V10h-2.1v8.5H9.2V10H7.5v8.5H5.3V8.2h2.2V6.7c0-2.4 1.5-4.2 4.3-4.2 1.1 0 2 .2 2.7.5l-.6 1.9c-.5-.2-1.1-.4-1.8-.4-1.5 0-2.3.8-2.3 2.2v1.4h10.7v10.3Z"/></svg></span>
+<span>Fiverr<span class="contact-sub">@dimindu_dineth</span></span>
+</a>
+</div>
+</div>
+</section>
 
-  <!-- Hire Me Popup -->
-  <div id="hire-modal" class="modal-bg">
-    <div class="modal">
-      <div class="modal-head">
-        <h3>Hire Dineth Dilshan</h3>
-        <button id="close-hire" type="button" class="btn btn-ghost" style="padding:5px 10px;">✕</button>
-      </div>
-      <textarea id="hire-note" placeholder="Hi Dineth, I would like to discuss a remote role or project..."></textarea>
-      <div class="modal-actions">
-        <a id="hire-gmail" class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Kgdddilshan@gmail.com&amp;su=Hire%20Inquiry" target="_blank" rel="noopener noreferrer">Send via Gmail</a>
-        <a id="hire-wa" class="btn btn-ghost" href="https://wa.me/94758247613?text=Hi%20Dineth%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
-      </div>
-    </div>
-  </div>
+<!-- Hire Me Popup -->
+<div id="hire-modal" class="modal-bg">
+<div class="modal">
+<div class="modal-head">
+<h3>Hire Dineth Dilshan</h3>
+<button id="close-hire" type="button" class="btn btn-ghost" style="padding:5px 10px;">✕</button>
+</div>
+<textarea id="hire-note" placeholder="Hi Dineth, I would like to discuss a remote role or project..."></textarea>
+<div class="modal-actions">
+<a id="hire-gmail" class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Kgdddilshan@gmail.com&amp;su=Hire%20Inquiry" target="_blank" rel="noopener noreferrer">Send via Gmail</a>
+<a id="hire-wa" class="btn btn-ghost" href="https://wa.me/94758247613?text=Hi%20Dineth%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
+</div>
+</div>
+</div>
 
-  <footer>©️ 2026 Dineth Dilshan • Hosted on GitHub Pages</footer>
+<footer>©️ 2026 Dineth Dilshan • Hosted on GitHub Pages</footer>
 
-  <script>
-    const modal = document.getElementById('hire-modal');
-    const note = document.getElementById('hire-note');
-    const gLink = document.getElementById('hire-gmail');
-    const wLink = document.getElementById('hire-wa');
+<script>
+const modal = document.getElementById('hire-modal');
+const note = document.getElementById('hire-note');
+const gLink = document.getElementById('hire-gmail');
+const wLink = document.getElementById('hire-wa');
 
-    function updateLinks() {
-      const msg = (note.value || 'Hi Dineth, I would like to discuss a remote role or project.').trim();
-      gLink.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=Kgdddilshan@gmail.com&su=Hire%20Inquiry%20-%20Dineth%20Dilshan&body=' + encodeURIComponent(msg);
-      wLink.href = 'https://wa.me/94758247613?text=' + encodeURIComponent(msg);
-    }
+function updateLinks() {
+const msg = (note.value || 'Hi Dineth, I would like to discuss a remote role or project.').trim();
+gLink.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=Kgdddilshan@gmail.com&su=Hire%20Inquiry%20-%20Dineth%20Dilshan&body=' + encodeURIComponent(msg);
+wLink.href = 'https://wa.me/94758247613?text=' + encodeURIComponent(msg);
+}
 
-    document.getElementById('hire-me-btn').onclick = () => { updateLinks(); modal.classList.add('open'); };
-    document.getElementById('close-hire').onclick = () => modal.classList.remove('open');
-    modal.onclick = (e) => { if (e.target === modal) modal.classList.remove('open'); };
-    note.oninput = updateLinks;
-  </script>
+document.getElementById('hire-me-btn').onclick = () => { updateLinks(); modal.classList.add('open'); };
+document.getElementById('close-hire').onclick = () => modal.classList.remove('open');
+modal.onclick = (e) => { if (e.target === modal) modal.classList.remove('open'); };
+note.oninput = updateLinks;
+</script>
 </body>
 </html>
